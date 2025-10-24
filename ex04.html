@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Profile Card</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background-color: #eaeaea;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .card {
+        background-color: #fff;
+        width: 320px;
+        border-radius: 20px;
+        box-shadow: 2px 4px 15px rgb(3, 3, 3);
+        text-align: center;
+        padding: 30px 20px;
+      }
+
+      .profile-img {
+        width: 90px;
+        height: 90px;
+        border: 1px solid rgb(203, 200, 200);
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 10px;
+      }
+
+      .name {
+        font-size: 18px;
+        margin-bottom: 5px;
+        font-weight: 600;
+      }
+
+      .job {
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+
+      .stats {
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 15px;
+      }
+
+      .stats div {
+        text-align: center;
+      }
+
+      .stats p:first-child {
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 2px;
+      }
+
+      .stats p:last-child {
+        font-weight: bold;
+        font-size: 16px;
+      }
+
+      .about {
+        font-size: 13px;
+        color: #777;
+        margin: 15px 0;
+        line-height: 1.5;
+      }
+
+      .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin: 15px 0;
+      }
+
+      .social-icons a {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: #f5f5f5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #555;
+        text-decoration: none;
+        font-size: 16px;
+        transition: all 0.3s ease;
+      }
+
+      .social-icons a:hover {
+        background-color: #007bff;
+        color: white;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 30px;
+        border: 1px solid #ccc;
+        border-radius: 25px;
+        color: #555;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background-color: #007bff;
+        color: white;
+        border-color: #007bff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="./broChhang.jpeg" alt="Profile" class="profile-img" />
+      <h2 class="name">Seat Sreylenn</h2>
+      <p class="job">Data Scientist</p>
+
+      <div class="stats">
+        <div>
+          <p>Projects</p>
+          <p>17</p>
+        </div>
+        <div>
+          <p>Following</p>
+          <p>159</p>
+        </div>
+        <div>
+          <p>Followers</p>
+          <p>205</p>
+        </div>
+      </div>
+
+      <p class="about">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed est et
+        velit ornare ultricies.
+      </p>
+
+      <div class="social-icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-square-linkedin"></i>
+        <i class="fa-brands fa-telegram"></i>
+        <i class="fa-brands fa-square-instagram"></i>
+      </div>
+
+      <a href="#" class="btn">View Profile</a>
+    </div>
+  </body>
+</html>
